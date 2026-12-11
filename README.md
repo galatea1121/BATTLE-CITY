@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="00-Banner.png" width="70%">
+<img src="00-banner.png" width="70%">
 
 # BATTLE CITY
 
