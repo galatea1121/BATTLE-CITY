@@ -1,0 +1,1069 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>BATTLE CITY · 센터카드</title><style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#110e11;color:#fff6f3;font-family:system-ui,sans-serif}button,input,select{font:inherit;color:inherit}button,select,input[type=number]{background:#28181c;border:1px solid #754044;border-radius:10px;padding:12px}button{cursor:pointer}button.primary{background:#a8202c;border-color:#fd6368;font-weight:700}main{max-width:550px;margin:auto;padding:22px 16px}h1{font-size:25px;margin:0;letter-spacing:2px}small{color:#cfb3b4}section{margin-top:18px;background:#1c1417;border:1px solid #482b31;border-radius:15px;padding:16px}label{display:block;margin:12px 0 6px}select{width:100%}.row{display:flex;gap:8px;align-items:center}.row>*{flex:1;min-width:0}.row button{padding:10px 6px}.preview{height:145px;background:#0d080a;display:grid;place-items:center;border-radius:10px;overflow:hidden;color:#a68b8c}.preview img,.preview video{width:100%;height:100%;object-fit:contain}#screen{position:fixed;inset:0;z-index:10;background:#080609;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom));overflow:hidden;cursor:pointer;isolation:isolate;touch-action:manipulation}#screen[hidden]{display:none}#media,#shade{position:absolute;inset:0;z-index:-2;overflow:hidden}#media img,#media video{width:100%;height:100%;object-fit:contain;display:block}#media.motion img:not([data-gif]){animation:breathe 12s ease-in-out infinite alternate}#shade{z-index:-1;background:linear-gradient(#000d,transparent 28%,transparent 66%,#000e)}@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.045)}}.head,.foot{width:100%;max-width:680px;text-align:center}.head h2{font-family:Georgia,serif;font-style:italic;font-size:clamp(24px,5vw,38px);margin:0 0 8px;letter-spacing:1px;text-shadow:0 2px 8px #000}.plate{border:1px solid #bd565b;background:linear-gradient(#321217ed,#0a0809f5);box-shadow:0 0 15px #d2293529;border-radius:12px;padding:8px 12px;text-align:center}.plate small{display:block;font-size:clamp(10px,2vw,15px);font-weight:700;letter-spacing:2px;color:#ffc4bd}.value{font-family:system-ui,sans-serif;font-weight:850;font-variant-numeric:tabular-nums;line-height:1.05;font-size:clamp(35px,9vw,68px);color:#fff8f1;text-shadow:0 0 14px #ff384d77}.clock{max-width:360px;margin:auto}.clock .value{font-size:clamp(42px,11vw,78px)}.scores{display:grid;grid-template-columns:1fr 1fr;gap:8px}.foot p{font-size:12px;color:#d0bdbb;margin:10px 0 0}.brave .plate{border:2px solid #ff4d55;border-radius:2px;clip-path:polygon(11px 0,calc(100% - 11px) 0,100% 11px,100% calc(100% - 11px),calc(100% - 11px) 100%,11px 100%,0 calc(100% - 11px),0 11px);background:linear-gradient(135deg,#60101cea,#11090af5 45%,#3d0c12f5);box-shadow:inset 0 0 14px #b72232}.brave .value{font-style:italic}.brave .head h2{font-family:system-ui,sans-serif;text-shadow:0 0 12px #ff2638}.empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#917879;padding:40px;background:radial-gradient(ellipse,#431219 0,#0c080a 65%)}@media (orientation:landscape) and (max-height:500px){#screen{padding:8px}.head h2{font-size:20px;margin-bottom:3px}.plate{padding:4px 10px}.value,.clock .value{font-size:34px}.foot p{margin:3px 0}.head,.foot{max-width:520px}}@media(prefers-reduced-motion:reduce){#media.motion img{animation:none}}
+
+:root{--accent:#ff6269;--panel:#321217;--deep:#10080a;--soft:#ffc4bd;--glow:#ff626966}
+[hidden]{display:none!important}body{background:#110f13}main{padding-bottom:32px}section{border-color:#42333a}button.primary{background:#a8202c}.sampleRow{display:flex;gap:8px;margin-top:10px}.sampleRow button{flex:1;padding:9px 6px}.swatch{display:inline-block;width:18px;height:18px;vertical-align:middle;border:1px solid #fff7;border-radius:50%;margin-right:7px}#colorStatus{margin:10px 0;color:var(--soft)}#manualColor{width:100%;height:44px;background:none;border:1px solid #754044;border-radius:8px}#preview{height:180px}#screen{background:var(--deep)}#screen .brand{width:min(100%,420px);height:auto;display:block;margin:0 auto 8px;filter:drop-shadow(0 2px 5px #000)}#screen .head{max-width:640px}#screen .plate{position:relative;border:0;border-radius:0;isolation:isolate;clip-path:polygon(9% 0,91% 0,100% 50%,91% 100%,9% 100%,0 50%);background:linear-gradient(150deg,#e5dce0,var(--accent) 22%,#554a4c 48%,var(--accent) 79%,#f1dce0);padding:10px 15px;box-shadow:none}#screen .plate::before{content:"";position:absolute;inset:2px;z-index:-1;background:linear-gradient(180deg,var(--panel),#080709 80%);clip-path:inherit}#screen .plate::after{content:"";position:absolute;inset:5px;z-index:-1;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);clip-path:inherit;opacity:.6}#screen .plate small{color:var(--soft);letter-spacing:1.4px}#screen .value{font-family:Georgia,serif;font-style:italic;color:#fffaf3;text-shadow:0 0 12px var(--glow);font-variant-numeric:tabular-nums}#screen .clock{width:87%;max-width:370px}#screen .clock .value{font-size:clamp(40px,11vw,76px)}#screen .scores .value{font-size:clamp(25px,8vw,64px)}#screen .scores{gap:5px}#screen .foot p{color:#fff9}#screen .empty{background:radial-gradient(ellipse,var(--panel),var(--deep) 70%)}#screen #shade{background:linear-gradient(#000c,transparent 30%,transparent 62%,#000e)}#screen .head,#screen .foot{animation:drift 180s ease-in-out infinite alternate}@keyframes drift{from{transform:translate(-1px,-1px)}to{transform:translate(2px,2px)}}@media(orientation:landscape) and (max-height:500px){#screen .brand{width:230px;margin-bottom:2px}#screen .plate{padding:4px 12px}#screen .clock .value,#screen .scores .value{font-size:32px}}@media(prefers-reduced-motion:reduce){#screen .head,#screen .foot{animation:none}}
+
+/* Build 43: local clipping and explicit media box, including mobile content:// viewers. */
+#preview{position:relative;isolation:isolate;overflow:hidden;contain:layout paint;display:grid;place-items:center}
+#preview>img,#preview>video{position:absolute;inset:0;display:block;width:100%;height:100%;min-width:0;min-height:0;max-width:100%;max-height:100%;object-position:center center}
+#media{isolation:isolate;contain:layout paint}
+#preview>.foil,#media>.foil{max-width:100%;max-height:100%;margin:0}
+/* Fixed microfacet optical foil overlay */
+.foil{position:absolute;pointer-events:none;z-index:1;mix-blend-mode:screen;display:block}.foil[data-kind=holo]{mix-blend-mode:normal}.foil[data-kind=none]{display:none}.foil-note{color:#cfb3b4;font-size:12px;line-height:1.5}.foil-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+
+.fillBackdrop,.enhancedArt{position:absolute;pointer-events:none;display:block;margin:0;max-width:100%;max-height:100%}.fillBackdrop{inset:0;width:100%;height:100%;z-index:-1;background:#09080b}.enhancedArt{z-index:0}#preview,#media{isolation:isolate}#media>img,#media>video{position:absolute;inset:0}
+#screen .brand{width:auto;height:clamp(50px,12vh,128px);object-fit:contain;max-width:82vw}body{background:#101012}
+html.moon body{background:#140a21;color:#fdf8ff}html.moon section,html.moon button,html.moon select,html.moon input{background:#21142d;border-color:#52405f;color:#fdf8ff}html.moon button.primary{background:#352047;color:#dec6ff}
+</style></head><body><main><small>센터카드 모드 · 비AI 화질 보정</small><section><b>1. 일러스트 등록</b><p><small>기기에 있는 이미지 또는 동영상. 영상은 무음으로 반복 재생합니다.</small></p><div class="preview" id="preview">등록한 미디어 없음</div><label for="file">파일 선택</label><input id="file" type="file" accept="image/*,video/*"><p id="message" role="status"><small>파일은 외부 서버로 전송하지 않습니다.</small></p><button id="remove">미디어 제거</button></section><section><b>2. 프레임 색상 및 자동 실행</b><p><small>일러스트에서 프레임 색상을 자동으로 추출합니다.</small></p><label for="colorMode">프레임 색상</label><select id="colorMode"><option value="auto">일러스트 색감 자동 분석 (기본)</option><option value="manual">직접 지정</option><option value="fixed">비욘드 더 브레이브 고정</option></select><label id="manualLabel" hidden>직접 색상 선택<input id="manualColor" type="color" value="#ff6269"></label><p id="colorStatus" role="status"><span class="swatch" id="swatch" style="background:var(--accent)"></span><span id="colorText">기본 빨강</span></p><label for="fit">일러스트 표시 방식</label><select id="fit"><option value="contain">전체 표시</option><option value="cover">화면 채우기 (비율 유지 · 일부 잘림)</option><option value="smart">스마트 채우기 (원본 전체 + 배경 확장)</option></select><label for="quality">이미지 화질 보정 (비AI)</label><select id="quality"><option value="balanced" selected>고품질 보간 + 약한 선명도 (기본)</option><option value="sharp">선명하게</option><option value="off">끄기 · 기존 방식</option></select><p id="qualityStatus" class="foil-note" role="status">JPG/PNG/BMP 정지 이미지 지원 · 영상/GIF/WebP 원본 재생 유지</p><label for="glow">발광 효과</label><select id="glow"><option value="weak">약하게</option><option value="strong">강하게</option><option value="off">끄기</option></select><label for="delay">자동 실행 시간</label><select id="delay"><option value="0">끄기</option><option value="30">30초</option><option value="60">1분</option><option value="180">3분</option><option value="300">5분</option></select><label>레어도 이펙트</label><select id="foilKind"><option value="none">없음</option><option value="secret">시크릿 레어 · 사선 미세 입자</option><option value="holo">홀로그래픽 레어 · 은백색 입체 반사</option><option value="prismatic" selected>프리즈마틱 시크릿 레어 · 세로 미세 격자</option></select><div class="foil-controls"><label>강도<select id="foilStrength"><option value="0.28">약</option><option value="0.55" selected>중</option><option value="0.8">강</option></select></label><label>속도<select id="foilSpeed"><option value="16">느림</option><option value="10" selected>보통</option><option value="6">빠름</option></select></label></div><p class="foil-note">위 미리보기에서도 패턴이 적용됩니다. 일러스트 자체는 변형하지 않습니다. 고정된 미세 입자 위로 빛의 반사만 이동합니다. 별도 그래픽 가속 없이 작동하는 Canvas 기반입니다.</p></section><section><b>3. LP / 타이머</b><div class="row"><label>PLAYER 1 LP<input id="p1" type="number" min="0" max="999999999" value="8000" style="width:100%"></label><label>PLAYER 2 LP<input id="p2" type="number" min="0" max="999999999" value="8000" style="width:100%"></label></div><h2 id="clock" style="text-align:center;font-variant-numeric:tabular-nums">00:00</h2><div class="row"><button id="toggle">시작</button><button id="resetTime">시간 초기화</button><button id="resetLP">LP 초기화</button></div><p><small>웹의 LP와 타이머는 Android 앱과 별도로 동작합니다.</small></p><button class="primary" id="launch" style="width:100%">센터카드 실행</button></section></main><div id="screen" hidden tabindex="0" role="button" aria-label="센터카드 종료"><div id="media"></div><div id="shade"></div><div class="head"><img class="brand" src="brand.webp" alt="BATTLE CITY"><div class="plate clock"><small>DUEL TIME</small><div class="value" id="screenClock">00:00</div></div></div><div class="foot"><div class="scores"><div class="plate"><small>PLAYER 1 · LP</small><div class="value" id="s1">8000</div></div><div class="plate"><small>PLAYER 2 · LP</small><div class="value" id="s2">8000</div></div></div><p>터치하면 복귀</p></div></div><script>"use strict";
+const $ = (id) => document.getElementById(id);
+let mediaFile = null,
+  url = null,
+  elapsed = 0,
+  started = null,
+  idle = null,
+  lock = null,
+  open = false,
+  selection = 0;
+const settings = [
+  "colorMode",
+  "manualColor",
+  "fit",
+  "glow",
+  "delay",
+  "foilKind",
+  "foilStrength",
+  "foilSpeed",
+  "quality",
+];
+function storage() {
+  try {
+    const s = JSON.parse(localStorage.getItem("bc-center-v1") || "{}");
+    settings.forEach((k) => {
+      if (s[k] != null) {
+        if (k === "motion") $(k).checked = s[k];
+        else $(k).value = s[k];
+      }
+    });
+  } catch (e) {}
+}
+function save() {
+  try {
+    localStorage.setItem(
+      "bc-center-v1",
+      JSON.stringify(
+        Object.fromEntries(
+          settings.map((k) => [k, k === "motion" ? $(k).checked : $(k).value]),
+        ),
+      ),
+    );
+  } catch (e) {}
+}
+function db() {
+  return new Promise((resolve, reject) => {
+    let r = indexedDB.open("bc-center-media-v1", 1);
+    r.onupgradeneeded = () => r.result.createObjectStore("media");
+    r.onsuccess = () => resolve(r.result);
+    r.onerror = () => reject(r.error);
+  });
+}
+async function persist(file) {
+  const d = await db();
+  try {
+    await new Promise((resolve, reject) => {
+      const t = d.transaction("media", "readwrite");
+      if (file) t.objectStore("media").put(file, "selected");
+      else t.objectStore("media").delete("selected");
+      t.oncomplete = resolve;
+      t.onerror = () => reject(t.error);
+      t.onabort = () => reject(t.error);
+    });
+  } finally {
+    d.close();
+  }
+}
+async function restore() {
+  let d;
+  try {
+    d = await db();
+    const f = await new Promise((resolve, reject) => {
+      const r = d.transaction("media").objectStore("media").get("selected");
+      r.onsuccess = () => resolve(r.result);
+      r.onerror = () => reject(r.error);
+    });
+    if (f && !selection) setMedia(f);
+  } catch (e) {
+  } finally {
+    if (d) d.close();
+  }
+}
+function setMedia(f) {
+  if (url) URL.revokeObjectURL(url);
+  mediaFile = f;
+  url = f ? URL.createObjectURL(f) : null;
+  renderMedia($("preview"), true);
+  analyze(f);
+}
+function renderMedia(target, preview) {
+  target.replaceChildren();
+  if (!mediaFile) {
+    if (preview)
+      $("qualityStatus").textContent =
+        "JPG/PNG/BMP 정지 이미지 지원 · 영상/GIF/WebP 원본 재생 유지";
+    const n = document.createElement("div");
+    if (!preview) n.className = "empty";
+    n.textContent = preview
+      ? "등록한 미디어 없음"
+      : "이미지 또는 동영상을 등록하면 이곳에 표시됩니다.";
+    target.append(n);
+    return;
+  }
+  const video = mediaFile.type.startsWith("video/");
+  let n = document.createElement(video ? "video" : "img");
+  n.src = url;
+  n.style.objectFit = fitMode();
+  if (video) {
+    n.muted = true;
+    n.loop = true;
+    n.playsInline = true;
+    n.preload = "metadata";
+    if (!preview) {
+      n.autoplay = true;
+      n.play().catch(() => {
+        $("message").textContent = "브라우저가 자동 재생을 제한했습니다.";
+      });
+    }
+  } else if (mediaFile.type === "image/gif") n.dataset.gif = "true";
+  n.onerror = () => {
+    $("message").textContent = "이 파일 형식은 기기에서 재생할 수 없습니다.";
+    target.replaceChildren(document.createTextNode("미디어 재생 실패"));
+  };
+  target.append(n);
+  attachQuality(target, n);
+  attachFoil(target, n);
+}
+$("file").onchange = async (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  if (!/^(image|video)\//.test(f.type)) {
+    $("message").textContent = "이미지 또는 동영상을 선택하세요.";
+    return;
+  }
+  selection++;
+  setMedia(f);
+  try {
+    await persist(f);
+    $("message").textContent = "등록 및 기기 저장 완료";
+  } catch (e) {
+    $("message").textContent =
+      "등록 완료 · 이 브라우저는 파일 영구 저장을 지원하지 않습니다.";
+  }
+};
+$("remove").onclick = async () => {
+  selection++;
+  setMedia(null);
+  $("file").value = "";
+  try {
+    await persist(null);
+    $("message").textContent = "미디어 제거 완료";
+  } catch (e) {
+    $("message").textContent = "현재 화면에서 제거 · 저장소 삭제 실패";
+  }
+};
+function ms() {
+  return (
+    elapsed + (started === null ? 0 : Math.max(0, performance.now() - started))
+  );
+}
+function clock() {
+  let t = Math.floor(ms() / 1000);
+  return (
+    String(Math.floor(t / 60)).padStart(2, "0") +
+    ":" +
+    String(t % 60).padStart(2, "0")
+  );
+}
+function score(id) {
+  let n = Number($(id).value);
+  return Number.isFinite(n)
+    ? Math.min(999999999, Math.max(0, Math.floor(n)))
+    : 8000;
+}
+function tick() {
+  const t = clock();
+  $("clock").textContent = t;
+  $("screenClock").textContent = t;
+  $("s1").textContent = score("p1");
+  $("s2").textContent = score("p2");
+}
+$("toggle").onclick = () => {
+  if (started === null) {
+    started = performance.now();
+    $("toggle").textContent = "정지";
+  } else {
+    elapsed = ms();
+    started = null;
+    $("toggle").textContent = "시작";
+  }
+  tick();
+};
+$("resetTime").onclick = () => {
+  elapsed = 0;
+  started = null;
+  $("toggle").textContent = "시작";
+  tick();
+};
+$("resetLP").onclick = () => {
+  $("p1").value = $("p2").value = 8000;
+  tick();
+};
+function arm() {
+  clearTimeout(idle);
+  if (!open && !document.hidden && +$("delay").value > 0)
+    idle = setTimeout(show, +$("delay").value * 1000);
+}
+async function wake() {
+  try {
+    if (open && !document.hidden && navigator.wakeLock) {
+      const requested = await navigator.wakeLock.request("screen");
+      if (open) lock = requested;
+      else await requested.release();
+    }
+  } catch (e) {}
+}
+function show() {
+  if (open) return;
+  open = true;
+  if (window.frameElement) window.frameElement.style.cssText="position:fixed;inset:0;z-index:10000;width:100%;height:100%;min-height:0;border-radius:0";
+  clearTimeout(idle);
+  $("screen").className = "adaptive";
+  applyPalette();
+  $("media").className = "";
+  $("screen").hidden = false;
+  renderMedia($("media"), false);
+  tick();
+  $("screen").focus();
+  wake();
+}
+function close() {
+  if (!open) return;
+  open = false;
+  if(window.frameElement)window.frameElement.style.cssText="";
+  $("screen").hidden = true;
+  $("media").replaceChildren();
+  if (lock) {
+    lock.release().catch(() => {});
+    lock = null;
+  }
+  $("launch").focus();
+  arm();
+}
+$("launch").onclick = show;
+$("screen").onclick = close;
+$("screen").onkeydown = (e) => {
+  if (["Escape", "Enter", " "].includes(e.key)) {
+    e.preventDefault();
+    close();
+  }
+};
+settings.forEach(
+  (k) =>
+    ($(k).onchange = () => {
+      save();
+      applyPalette();
+      arm();
+      if (k === "fit" || k === "quality") renderMedia($("preview"), true);
+      updateFoils();
+    }),
+);
+$("manualColor").oninput = applyPalette;
+["pointerdown", "keydown", "input"].forEach((e) =>
+  document.addEventListener(e, arm),
+);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) {
+    clearTimeout(idle);
+    if (open) close();
+  } else arm();
+}); /* Local adaptive palette. Accepts one or more small RGBA samples. */
+function chooseHue(samples) {
+  const bins = new Float64Array(24);
+  let weight = 0;
+  for (const arr of samples) {
+    for (let i = 0; i < arr.length; i += 4) {
+      if (arr[i + 3] < 180) continue;
+      let r = arr[i] / 255,
+        g = arr[i + 1] / 255,
+        b = arr[i + 2] / 255,
+        m = Math.max(r, g, b),
+        n = Math.min(r, g, b),
+        d = m - n;
+      if (m < 0.13 || d < 0.12) continue;
+      let s = d / m;
+      if (s < 0.23) continue;
+      let h =
+        m === r
+          ? ((g - b) / d + 6) % 6
+          : m === g
+            ? (b - r) / d + 2
+            : (r - g) / d + 4;
+      h *= 60;
+      let w = s * s * Math.sqrt(m) * d;
+      let k = Math.floor(h / 15) % 24;
+      bins[k] += w;
+      weight += w;
+    }
+  }
+  if (weight < 1) return null;
+  let best = 0,
+    peak = -1;
+  for (let k = 0; k < 24; k++) {
+    let score = bins[k] + 0.55 * (bins[(k + 23) % 24] + bins[(k + 1) % 24]);
+    if (score > peak) {
+      peak = score;
+      best = k;
+    }
+  }
+  let x = 0,
+    y = 0;
+  for (let j = -1; j <= 1; j++) {
+    let k = (best + j + 24) % 24;
+    let angle = ((k + 0.5) * Math.PI) / 12;
+    x += Math.cos(angle) * bins[k];
+    y += Math.sin(angle) * bins[k];
+  }
+  return ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360;
+}
+function hslHex(h, s, l) {
+  s /= 100;
+  l /= 100;
+  const a = s * Math.min(l, 1 - l);
+  const f = (n) => {
+    const k = (n + h / 30) % 12;
+    return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))))
+      .toString(16)
+      .padStart(2, "0");
+  };
+  return "#" + f(0) + f(8) + f(4);
+}
+
+let analyzedHue = null,
+  analyzing = false,
+  analysisVersion = 0;
+function applyPalette() {
+  let mode = $("colorMode").value,
+    h = analyzedHue,
+    accent,
+    panel,
+    deep,
+    soft;
+  $("manualLabel").hidden = mode !== "manual";
+  if (mode === "manual") {
+    accent = $("manualColor").value;
+    panel = accent + "36";
+    deep = "#09090c";
+    soft = "#fff5f0";
+  } else if (mode === "auto" && h !== null) {
+    accent = hslHex(h, 82, 68);
+    panel = hslHex(h, 48, 16);
+    deep = hslHex(h, 36, 6);
+    soft = hslHex(h, 65, 88);
+  } else if (mode === "auto" && mediaFile && !analyzing) {
+    accent = "#c9d1dc";
+    panel = "#252b33";
+    deep = "#0b0d11";
+    soft = "#e9edf5";
+  } else {
+    accent = "#ff6269";
+    panel = "#321217";
+    deep = "#10080a";
+    soft = "#ffc4bd";
+  }
+  let root = document.documentElement.style;
+  root.setProperty("--accent", accent);
+  root.setProperty("--panel", panel);
+  root.setProperty("--deep", deep);
+  root.setProperty("--soft", soft);
+  root.setProperty(
+    "--glow",
+    accent + ({ off: "00", weak: "55", strong: "bb" }[$("glow").value] || "55"),
+  );
+  $("colorText").textContent =
+    mode === "manual"
+      ? "직접 지정 · " + accent
+      : mode === "fixed"
+        ? "고정 빨강 · " + accent
+        : analyzing
+          ? "미디어 색상 분석 중…"
+          : h === null
+            ? mediaFile
+              ? "무채색/분석 불가 · 실버"
+              : "기본 빨강"
+            : "자동 추출 · " + accent;
+}
+function waitFor(el, event, action) {
+  return new Promise((resolve, reject) => {
+    let timer;
+    function clear() {
+      clearTimeout(timer);
+      el.removeEventListener(event, ok);
+      el.removeEventListener("error", bad);
+    }
+    function ok() {
+      clear();
+      resolve();
+    }
+    function bad() {
+      clear();
+      reject(Error("media decode"));
+    }
+    el.addEventListener(event, ok, { once: true });
+    el.addEventListener("error", bad, { once: true });
+    timer = setTimeout(bad, 6000);
+    try {
+      action();
+    } catch (e) {
+      bad();
+    }
+  });
+}
+async function analyze(f) {
+  const token = ++analysisVersion;
+  analyzedHue = null;
+  analyzing = !!f;
+  applyPalette();
+  if (!f) return;
+  const source = URL.createObjectURL(f),
+    canvas = document.createElement("canvas");
+  canvas.width = canvas.height = 64;
+  const ctx = canvas.getContext("2d", { willReadFrequently: true }),
+    samples = [];
+  let el;
+  function sample() {
+    ctx.clearRect(0, 0, 64, 64);
+    ctx.drawImage(el, 0, 0, 64, 64);
+    samples.push(ctx.getImageData(0, 0, 64, 64).data);
+  }
+  try {
+    if (f.type.startsWith("video/")) {
+      el = document.createElement("video");
+      el.muted = true;
+      el.playsInline = true;
+      el.preload = "auto";
+      await waitFor(el, "loadeddata", () => (el.src = source));
+      let d = el.duration;
+      if (Number.isFinite(d) && d > 0.25) {
+        for (const frac of [0.18, 0.5, 0.82]) {
+          if (token !== analysisVersion) return;
+          let t = Math.min(Math.max(0, d - 0.04), d * frac);
+          if (Math.abs(el.currentTime - t) > 0.015)
+            await waitFor(el, "seeked", () => (el.currentTime = t));
+          sample();
+        }
+      } else sample();
+    } else {
+      el = new Image();
+      await waitFor(el, "load", () => (el.src = source));
+      sample();
+    }
+    if (token === analysisVersion) analyzedHue = chooseHue(samples);
+  } catch (e) {
+    if (token === analysisVersion) analyzedHue = chooseHue(samples);
+  } finally {
+    if (el && el.tagName === "VIDEO") {
+      el.pause();
+      el.removeAttribute("src");
+      el.load();
+    }
+    URL.revokeObjectURL(source);
+    if (token === analysisVersion) {
+      analyzing = false;
+      applyPalette();
+    }
+  }
+}
+/* Build 42: local optical micrograin simulator. Canvas 2D; no GPU requirement. */
+function setupFoil(canvas, n) {
+  const ctx = canvas.getContext("2d", { alpha: true });
+  if (!ctx) return;
+  const scratch = document.createElement("canvas"),
+    sc = scratch.getContext("2d");
+  const art = document.createElement("canvas"),
+    ac = art.getContext("2d", { willReadFrequently: true });
+  let layers = [],
+    cacheKey = "",
+    last = 0,
+    previous = 0,
+    phase = 0.7,
+    artKey = "",
+    lastVideo = -1,
+    ghost = null,
+    grain = null;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  const hash = (x, y) => {
+    let a =
+      Math.imul(x ^ 0x37476139, 0x9e3779b1) ^
+      Math.imul(y ^ 0x1234567, 0x85ebca6b);
+    a = Math.imul(a ^ (a >>> 16), 0x7feb352d);
+    return ((a ^ (a >>> 15)) >>> 0) / 4294967296;
+  };
+  const clamp = (x) => Math.min(1, Math.max(0, x));
+  const frac = (x) => x - Math.floor(x);
+  const smooth = (a, b, x) => {
+    let k = clamp((x - a) / (b - a));
+    return k * k * (3 - 2 * k);
+  };
+  const tau = Math.PI * 2;
+  const spectral = (x) => [
+    0.59 + 0.41 * Math.cos(tau * x),
+    0.59 + 0.41 * Math.cos(tau * (x + 0.33)),
+    0.59 + 0.41 * Math.cos(tau * (x + 0.67)),
+  ];
+  function generate(kind, w, h, cssW, cssH) {
+    const count = 6;
+    layers = [];
+    const layerData = Array.from({ length: count }, () => new ImageData(w, h));
+    for (let y = 0; y < h; y++)
+      for (let x = 0; x < w; x++) {
+        const px = ((x + 0.5) * cssW) / w,
+          py = ((y + 0.5) * cssH) / h,
+          qx = x / w,
+          qy = y / h;
+        let ix, iy, shape;
+        if (kind === "secret") {
+          let u = ((px + py) * 0.70710678) / 3.05,
+            v = ((py - px) * 0.70710678) / 2.6;
+          iy = Math.floor(v);
+          u += 0.5 * (iy & 1);
+          ix = Math.floor(u);
+          let fx = frac(u),
+            fy = frac(v);
+          shape =
+            smooth(0.01, 0.2, fx) *
+            (1 - smooth(0.76, 0.98, fx)) *
+            smooth(0.03, 0.25, fy) *
+            (1 - smooth(0.7, 0.96, fy));
+        } else {
+          let u = px / 2.5;
+          ix = Math.floor(u);
+          let v = (py + hash(ix, 7) * 6) / 4.5;
+          iy = Math.floor(v);
+          let fx = frac(u),
+            fy = frac(v);
+          shape =
+            smooth(0.01, 0.15, fx) *
+            (1 - smooth(0.62, 0.93, fx)) *
+            smooth(0.01, 0.12, fy) *
+            (1 - smooth(0.87, 0.99, fy));
+        }
+        let r = hash(ix, iy),
+          r2 = hash(ix + 31, iy + 57),
+          offset = (y * w + x) * 4;
+        for (let k = 0; k < count; k++) {
+          let t = (k * tau) / count,
+            reflection = Math.pow(
+              0.5 + 0.5 * Math.cos(t + r * tau + qx * 3 + qy * 2),
+              3,
+            ),
+            hue =
+              kind === "secret"
+                ? 0.18 * r + qx * 0.27 + qy * 0.23 + (t / tau) * 0.9
+                : qx * 0.82 + qy * 0.25 + r * 0.11 + t / tau;
+          let c = spectral(hue),
+            mix = kind === "secret" ? 0.4 + 0.2 * reflection : 0.78;
+          let d = layerData[k].data;
+          d[offset] = 255 * (0.96 * (1 - mix) + c[0] * mix);
+          d[offset + 1] = 255 * (0.97 * (1 - mix) + c[1] * mix);
+          d[offset + 2] = 255 * (0.98 * (1 - mix) + c[2] * mix);
+          d[offset + 3] = 255 * shape * (0.26 + 0.3 * r2 + 0.44 * reflection);
+        }
+      }
+    for (const data of layerData) {
+      let el = document.createElement("canvas");
+      el.width = w;
+      el.height = h;
+      el.getContext("2d").putImageData(data, 0, 0);
+      layers.push(el);
+    }
+  }
+  function fitArt(w, h, iw, ih) {
+    let s =
+      $("fit").value === "cover"
+        ? Math.max(w / iw, h / ih)
+        : Math.min(w / iw, h / ih);
+    ac.clearRect(0, 0, w, h);
+    ac.drawImage(n, (w - iw * s) / 2, (h - ih * s) / 2, iw * s, ih * s);
+  }
+  function prepareGhost(w, h) {
+    let d = ac.getImageData(0, 0, w, h),
+      a = d.data,
+      g = new ImageData(w, h),
+      l = new Float32Array(w * h);
+    for (let p = 0; p < l.length; p++) {
+      let i = p * 4;
+      l[p] = 0.213 * a[i] + 0.715 * a[i + 1] + 0.072 * a[i + 2];
+    }
+    for (let y = 0; y < h; y++)
+      for (let x = 0; x < w; x++) {
+        let p = y * w + x,
+          i = p * 4;
+        let edge =
+          (l[y * w + Math.min(w - 1, x + 1)] - l[y * w + Math.max(0, x - 1)]) *
+            0.32 +
+          (l[Math.min(h - 1, y + 1) * w + x] - l[Math.max(0, y - 1) * w + x]) *
+            0.18;
+        let v = Math.max(0, Math.min(255, 15 + l[p] * 0.98 + edge));
+        g.data[i] = v * 0.89;
+        g.data[i + 1] = v * 0.97;
+        g.data[i + 2] = Math.min(255, v * 1.045 + 3);
+        g.data[i + 3] = a[i + 3];
+      }
+    ghost = document.createElement("canvas");
+    ghost.width = w;
+    ghost.height = h;
+    ghost.getContext("2d").putImageData(g, 0, 0);
+    if (!grain) {
+      grain = document.createElement("canvas");
+      grain.width = w;
+      grain.height = h;
+      const gc = grain.getContext("2d");
+      for (let y = 0; y < h; y += 2) {
+        for (let x = 0; x < w; x += 11) {
+          let r = hash(x, y);
+          if (r > 0.84) {
+            gc.fillStyle = `rgba(208,238,255,${(r - 0.84) * 2.6})`;
+            gc.fillRect(x + hash(x + 9, y) * 6, y, 3 + hash(x, y + 17) * 8, 1);
+          }
+        }
+      }
+    }
+  }
+  function frame(now) {
+    if (!canvas.isConnected) {
+      layers = [];
+      return;
+    }
+    requestAnimationFrame(frame);
+    const dt = previous ? Math.min(now - previous, 100) : 0;
+    previous = now;
+    if (!reduce.matches) phase += (dt * tau) / (+$("foilSpeed").value * 1000);
+    const kind = canvas.dataset.kind;
+    if (
+      !kind ||
+      kind === "none" ||
+      document.hidden ||
+      now - last < 40 ||
+      !canvas.clientWidth ||
+      !canvas.clientHeight
+    )
+      return;
+    last = now;
+    const video = n.tagName === "VIDEO",
+      iw = n.videoWidth || n.naturalWidth,
+      ih = n.videoHeight || n.naturalHeight;
+    if (!iw || !ih || (video && n.readyState < 2)) return;
+    const cw = canvas.clientWidth,
+      ch = canvas.clientHeight,
+      dpr = Math.min(devicePixelRatio || 1, 1.5, 850 / Math.max(cw, ch)),
+      w = Math.max(1, Math.round(cw * dpr)),
+      h = Math.max(1, Math.round(ch * dpr));
+    let key = [kind, w, h, cw, ch].join(":");
+    if (key !== cacheKey) {
+      cacheKey = key;
+      canvas.width = scratch.width = art.width = w;
+      canvas.height = scratch.height = art.height = h;
+      artKey = "";
+      ghost = null;
+      grain = null;
+      layers = [];
+      if (kind !== "holo") generate(kind, w, h, cw, ch);
+    }
+    const isAnimated =
+      video || ["image/gif", "image/webp"].includes(mediaFile?.type);
+    if (!artKey || (isAnimated && (!video || n.currentTime !== lastVideo))) {
+      fitArt(w, h, iw, ih);
+      artKey = "ready";
+      lastVideo = n.currentTime;
+      if (kind === "holo") prepareGhost(w, h);
+    }
+    const strength = +$("foilStrength").value;
+    ctx.clearRect(0, 0, w, h);
+    sc.clearRect(0, 0, w, h);
+    sc.globalCompositeOperation = "source-over";
+    sc.globalAlpha = 1;
+    const t = phase % tau,
+      light = 0.5 + 0.37 * Math.sin(t);
+    if (kind === "holo") {
+      if (!ghost) prepareGhost(w, h);
+      sc.drawImage(ghost, 0, 0);
+      sc.globalCompositeOperation = "screen";
+      let g = sc.createLinearGradient(
+        w * (light - 0.35),
+        0,
+        w * (light + 0.35),
+        h * 0.18,
+      );
+      g.addColorStop(0, "rgba(167,215,255,0)");
+      g.addColorStop(0.5, "rgba(210,240,255,.24)");
+      g.addColorStop(1, "rgba(167,215,255,0)");
+      sc.fillStyle = g;
+      sc.fillRect(0, 0, w, h);
+      sc.globalAlpha = 0.25 + 0.35 * (0.5 + 0.5 * Math.sin(t));
+      sc.drawImage(grain, 0, 0);
+      sc.globalAlpha = 1;
+      sc.globalCompositeOperation = "destination-in";
+      sc.drawImage(art, 0, 0);
+      ctx.globalAlpha = Math.min(0.95, strength * 1.16);
+      ctx.drawImage(scratch, 0, 0);
+    } else {
+      let pos = (t / tau) * layers.length,
+        j = Math.floor(pos) % layers.length,
+        f = frac(pos);
+      sc.globalAlpha = 1 - f;
+      sc.drawImage(layers[j], 0, 0);
+      sc.globalCompositeOperation = "lighter";
+      sc.globalAlpha = f;
+      sc.drawImage(layers[(j + 1) % layers.length], 0, 0);
+      sc.globalAlpha = 1;
+      sc.globalCompositeOperation = "destination-in";
+      let g = sc.createLinearGradient(
+        w * (light - 0.5),
+        0,
+        w * (light + 0.5),
+        h * 0.13,
+      );
+      g.addColorStop(0, "rgba(0,0,0,.37)");
+      g.addColorStop(0.38, "rgba(0,0,0,.93)");
+      g.addColorStop(0.58, "rgba(0,0,0,1)");
+      g.addColorStop(1, "rgba(0,0,0,.37)");
+      sc.fillStyle = g;
+      sc.fillRect(0, 0, w, h);
+      sc.drawImage(art, 0, 0);
+      ctx.globalAlpha = Math.min(1, strength * 1.28);
+      ctx.drawImage(scratch, 0, 0);
+    }
+    ctx.globalAlpha = 1;
+    canvas.dataset.rendered = "true";
+  }
+  requestAnimationFrame(frame);
+}
+
+function updateFoils() {
+  for (const foil of document.querySelectorAll(".foil")) {
+    foil.dataset.kind = $("foilKind").value;
+    foil.style.setProperty("--foil-strength", $("foilStrength").value);
+    foil.style.setProperty("--foil-time", $("foilSpeed").value + "s");
+  }
+}
+function attachFoil(target, n) {
+  const foil = document.createElement("canvas");
+  foil.className = "foil";
+  foil.setAttribute("aria-hidden", "true");
+  target.append(foil);
+  setupFoil(foil, n);
+  function layout() {
+    if (!n.isConnected || !foil.isConnected) return;
+    const w = target.clientWidth,
+      h = target.clientHeight,
+      iw = n.videoWidth || n.naturalWidth,
+      ih = n.videoHeight || n.naturalHeight;
+    if (!w || !h || !iw || !ih) {
+      foil.style.display = "none";
+      return;
+    }
+    let dw = w,
+      dh = h;
+    if (fitMode() === "contain") {
+      const scale = Math.min(w / iw, h / ih);
+      dw = iw * scale;
+      dh = ih * scale;
+    }
+    Object.assign(foil.style, {
+      display: "",
+      width: dw + "px",
+      height: dh + "px",
+      left: (w - dw) / 2 + "px",
+      top: (h - dh) / 2 + "px",
+    });
+  }
+  n.addEventListener("load", layout);
+  n.addEventListener("loadedmetadata", layout);
+  requestAnimationFrame(layout);
+  if (window.ResizeObserver) {
+    let ro = new ResizeObserver(() => {
+      if (!foil.isConnected) {
+        ro.disconnect();
+        return;
+      }
+      layout();
+    });
+    ro.observe(target);
+    let mo = new MutationObserver(() => {
+      if (!foil.isConnected) {
+        ro.disconnect();
+        mo.disconnect();
+      }
+    });
+    mo.observe(target, { childList: true });
+  }
+  updateFoils();
+}
+
+/* Build 44: local high quality resizing; no model/network. */
+const stillSupported = (f) =>
+  !!f && /^(image\/(jpeg|jpg|png|bmp))$/i.test(f.type);
+const fitMode = () => ($("fit").value === "cover" ? "cover" : "contain");
+function mediaGeometry(iw, ih, w, h, mode) {
+  const s = (mode === "cover" ? Math.max : Math.min)(w / iw, h / ih);
+  let dw = iw * s,
+    dh = ih * s;
+  return mode === "cover"
+    ? {
+        sx: (iw - w / s) / 2,
+        sy: (ih - h / s) / 2,
+        sw: w / s,
+        sh: h / s,
+        x: 0,
+        y: 0,
+        w,
+        h,
+      }
+    : {
+        sx: 0,
+        sy: 0,
+        sw: iw,
+        sh: ih,
+        x: (w - dw) / 2,
+        y: (h - dh) / 2,
+        w: dw,
+        h: dh,
+      };
+}
+function resizePlan(g, dpr) {
+  const factor = Math.min(
+    dpr || 1,
+    2.5,
+    1920 / Math.max(g.w, g.h),
+    Math.sqrt(2200000 / (g.w * g.h)),
+    4 * Math.min(g.sw / g.w, g.sh / g.h),
+  );
+  return [
+    Math.max(1, Math.round(g.w * factor)),
+    Math.max(1, Math.round(g.h * factor)),
+  ];
+}
+function sinc(x) {
+  if (Math.abs(x) < 1e-7) return 1;
+  return Math.sin(Math.PI * x) / (Math.PI * x);
+}
+function taps(src, dst) {
+  const step = src / dst,
+    scale = Math.max(1, step),
+    radius = 3 * scale,
+    all = [];
+  for (let j = 0; j < dst; j++) {
+    const p = (j + 0.5) * step - 0.5;
+    let row = [],
+      sum = 0;
+    for (let i = Math.ceil(p - radius); i <= Math.floor(p + radius); i++) {
+      let q = (p - i) / scale;
+      if (Math.abs(q) >= 3) continue;
+      let v = sinc(q) * sinc(q / 3);
+      row.push([Math.max(0, Math.min(src - 1, i)), v]);
+      sum += v;
+    }
+    all.push(row.map(([i, v]) => [i, v / sum]));
+  }
+  return all;
+}
+function resampleLanczos(src, sw, sh, dw, dh) {
+  const tx = taps(sw, dw),
+    ty = taps(sh, dh),
+    temp = new Float32Array(dw * sh * 4),
+    out = new Uint8ClampedArray(dw * dh * 4);
+  for (let y = 0; y < sh; y++)
+    for (let x = 0; x < dw; x++) {
+      let k = (y * dw + x) * 4;
+      let r = 0,
+        g = 0,
+        b = 0,
+        a = 0;
+      for (const [ix, v] of tx[x]) {
+        let i = (y * sw + ix) * 4,
+          alpha = src[i + 3] / 255;
+        r += src[i] * alpha * v;
+        g += src[i + 1] * alpha * v;
+        b += src[i + 2] * alpha * v;
+        a += src[i + 3] * v;
+      }
+      temp[k] = r;
+      temp[k + 1] = g;
+      temp[k + 2] = b;
+      temp[k + 3] = a;
+    }
+  for (let y = 0; y < dh; y++)
+    for (let x = 0; x < dw; x++) {
+      let k = (y * dw + x) * 4,
+        r = 0,
+        g = 0,
+        b = 0,
+        a = 0;
+      for (const [iy, v] of ty[y]) {
+        let i = (iy * dw + x) * 4;
+        r += temp[i] * v;
+        g += temp[i + 1] * v;
+        b += temp[i + 2] * v;
+        a += temp[i + 3] * v;
+      }
+      if (a > 0.5) {
+        out[k] = (r * 255) / a;
+        out[k + 1] = (g * 255) / a;
+        out[k + 2] = (b * 255) / a;
+        out[k + 3] = a;
+      }
+    }
+  return out;
+}
+function sharpenPixels(data, w, h, amount) {
+  if (!amount) return;
+  const copy = new Uint8ClampedArray(data);
+  for (let y = 1; y < h - 1; y++)
+    for (let x = 1; x < w - 1; x++) {
+      let i = (y * w + x) * 4;
+      if (
+        copy[i + 3] < 250 ||
+        [i - 4, i + 4, i - w * 4, i + w * 4].some((j) => copy[j + 3] < 250)
+      )
+        continue;
+      for (let c = 0; c < 3; c++) {
+        let k = i + c,
+          avg =
+            (copy[k - 4] + copy[k + 4] + copy[k - w * 4] + copy[k + w * 4]) / 4,
+          delta = copy[k] - avg;
+        if (Math.abs(delta) > 3)
+          data[k] = copy[k] + Math.max(-16, Math.min(16, delta * amount));
+      }
+    }
+}
+function enhanceStill(n, canvas, g, dw, dh, quality) {
+  const c = document.createElement("canvas");
+  const pre = Math.min(
+    1,
+    1800 / Math.max(g.sw, g.sh),
+    Math.sqrt(1600000 / (g.sw * g.sh)),
+    (dw * 1.5) / g.sw,
+    (dh * 1.5) / g.sh,
+  );
+  c.width = Math.max(1, Math.round(g.sw * pre));
+  c.height = Math.max(1, Math.round(g.sh * pre));
+  const ctx = c.getContext("2d", { willReadFrequently: true });
+  ctx.imageSmoothingEnabled = true;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(n, g.sx, g.sy, g.sw, g.sh, 0, 0, c.width, c.height);
+  let pixels = ctx.getImageData(0, 0, c.width, c.height).data;
+  let out = resampleLanczos(pixels, c.width, c.height, dw, dh);
+  sharpenPixels(out, dw, dh, quality === "sharp" ? 0.34 : 0.16);
+  canvas.width = dw;
+  canvas.height = dh;
+  canvas.getContext("2d").putImageData(new ImageData(out, dw, dh), 0, 0);
+}
+function attachQuality(target, n) {
+  const f = mediaFile;
+  const backdrop = document.createElement("canvas");
+  backdrop.className = "fillBackdrop";
+  backdrop.setAttribute("aria-hidden", "true");
+  target.insertBefore(backdrop, n);
+  const enhanced = document.createElement("canvas");
+  enhanced.className = "enhancedArt";
+  enhanced.setAttribute("aria-hidden", "true");
+  enhanced.hidden = true;
+  target.append(enhanced);
+  let timer = 0,
+    last = "",
+    bgKey = "";
+  function layout() {
+    if (!n.isConnected) return;
+    const w = target.clientWidth,
+      h = target.clientHeight,
+      iw = n.videoWidth || n.naturalWidth,
+      ih = n.videoHeight || n.naturalHeight;
+    if (!w || !h || !iw || !ih || (n.tagName === "VIDEO" && n.readyState < 2))
+      return;
+    const mode = $("fit").value,
+      quality = $("quality").value,
+      g = mediaGeometry(iw, ih, w, h, fitMode());
+    const [dw, dh] = resizePlan(g, devicePixelRatio || 1);
+    const key = [w, h, iw, ih, mode, quality, dw, dh].join(":");
+    if (key === last) return;
+    last = key;
+    backdrop.hidden = mode !== "smart";
+    if (mode === "smart" && bgKey !== key) {
+      bgKey = key;
+      let scale = Math.min(1, 360 / Math.max(w, h));
+      backdrop.width = Math.max(1, Math.round(w * scale));
+      backdrop.height = Math.max(1, Math.round(h * scale));
+      let bx = backdrop.getContext("2d"),
+        bw = backdrop.width,
+        bh = backdrop.height,
+        gg = mediaGeometry(iw, ih, bw, bh, "cover");
+      bx.clearRect(0, 0, bw, bh);
+      bx.filter = "blur(12px) brightness(0.48) saturate(0.85)";
+      bx.drawImage(n, gg.sx, gg.sy, gg.sw, gg.sh, -15, -15, bw + 30, bh + 30);
+      bx.filter = "none";
+    }
+    enhanced.hidden = true;
+    n.style.opacity = "1";
+    enhanced.dataset.ready = "false";
+    if (target.id === "preview")
+      $("qualityStatus").textContent =
+        `원본 ${iw}×${ih} · ${stillSupported(f) ? (quality === "off" ? "기본 보간" : "고품질 보정 준비") : "움직이는 미디어/기타 형식: 원본 재생"}`;
+    if (!stillSupported(f) || quality === "off") return;
+    try {
+      enhanceStill(n, enhanced, g, dw, dh, quality);
+      Object.assign(enhanced.style, {
+        left: g.x + "px",
+        top: g.y + "px",
+        width: g.w + "px",
+        height: g.h + "px",
+      });
+      enhanced.hidden = false;
+      n.style.opacity = "0";
+      enhanced.dataset.ready = "true";
+      if (target.id === "preview")
+        $("qualityStatus").textContent =
+          `원본 ${iw}×${ih} · 미리보기 ${dw}×${dh} 보정 완료 (실행 시 화면 크기에 맞춰 다시 계산)`;
+    } catch (e) {
+      enhanced.hidden = true;
+      if (target.id === "preview")
+        $("qualityStatus").textContent = "보정 실패 · 원본 표시 유지";
+    }
+  }
+  function schedule() {
+    clearTimeout(timer);
+    timer = setTimeout(layout, 90);
+  }
+  n.addEventListener("load", schedule);
+  n.addEventListener("loadeddata", schedule);
+  if (n.complete || n.readyState >= 2) schedule();
+  if (window.ResizeObserver) {
+    const ro = new ResizeObserver(schedule);
+    ro.observe(target);
+    const mo = new MutationObserver(() => {
+      if (!n.isConnected) {
+        clearTimeout(timer);
+        ro.disconnect();
+        mo.disconnect();
+      }
+    });
+    mo.observe(target, { childList: true });
+  }
+}
+
+storage();
+applyPalette();
+restore();
+tick();
+setInterval(tick, 250);
+arm();
+
+try{document.documentElement.classList.toggle("moon",parent.document.documentElement.dataset.theme==="moonlight")}catch(_){}</script></body></html>
