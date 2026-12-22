@@ -8,7 +8,7 @@
 
 **유희왕 듀얼리스트를 위한 올인원 듀얼 지원 애플리케이션**
 
-![Version](https://img.shields.io/badge/VERSION-1.0-B91C1C?style=for-the-badge)
+![Version](https://img.shields.io/badge/VERSION-1.0.1-B91C1C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 [![APK 다운로드](https://img.shields.io/badge/APK-DOWNLOAD-B91C1C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/galatea1121/BATTLE-CITY/releases/latest)
@@ -71,7 +71,7 @@ LP 계산부터 카드 인식, 덱 제작, 대회 전적 관리까지.
 
 [![Download APK](https://img.shields.io/badge/BATTLE_CITY-APK_DOWNLOAD-B91C1C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/galatea1121/BATTLE-CITY/releases/latest)
 
-[APK 직접 다운로드](https://github.com/galatea1121/BATTLE-CITY/releases/download/v1.0/BATTLE-CITY-1.0.apk)
+[APK 직접 다운로드](https://github.com/galatea1121/BATTLE-CITY/releases/download/v1.0.1/BATTLE-CITY-1.0.1-build50.apk)
 
 [전체 업데이트 내역](https://github.com/galatea1121/BATTLE-CITY/releases)
 
