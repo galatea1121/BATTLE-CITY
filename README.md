@@ -8,7 +8,7 @@
 
 **유희왕 듀얼리스트를 위한 올인원 듀얼 지원 애플리케이션**
 
-![Version](https://img.shields.io/badge/VERSION-1.0.2-B91C1C?style=for-the-badge)
+![Version](https://img.shields.io/badge/VERSION-1.0.3-B91C1C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 [![웹 버전 바로가기](https://img.shields.io/badge/WEB-OPEN-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://battlecity-duel.github.io/)
