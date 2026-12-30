@@ -11,6 +11,7 @@
 ![Version](https://img.shields.io/badge/VERSION-1.0.2-B91C1C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
+[![웹 버전 바로가기](https://img.shields.io/badge/WEB-OPEN-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://battlecity-duel.github.io/)
 [![APK 다운로드](https://img.shields.io/badge/APK-DOWNLOAD-B91C1C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/galatea1121/BATTLE-CITY/releases/latest)
 
 #### ─이 배틀 시티에서…… 나는 진정한 듀얼리스트가 될 거야! 그 때까지 기다려 줘! 붉은 눈!!─
