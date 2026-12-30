@@ -61,7 +61,7 @@ LP 계산부터 카드 인식, 덱 제작, 대회 전적 관리까지.
 
 ## 다운로드 및 설치
 
-**Android 전용 · 정식 버전 1.0.1**
+**Android 전용 · 정식 버전 1.0.3**
 
 1. 아래 다운로드 버튼을 누릅니다.
 2. Assets에서 APK 파일을 다운로드합니다.
@@ -71,8 +71,6 @@ LP 계산부터 카드 인식, 덱 제작, 대회 전적 관리까지.
 <div align="center">
 
 [![Download APK](https://img.shields.io/badge/BATTLE_CITY-APK_DOWNLOAD-B91C1C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/galatea1121/BATTLE-CITY/releases/latest)
-
-[APK 직접 다운로드](https://github.com/galatea1121/BATTLE-CITY/releases/download/v1.0.1/BATTLE-CITY-1.0.1-build50.apk)
 
 [전체 업데이트 내역](https://github.com/galatea1121/BATTLE-CITY/releases)
 
